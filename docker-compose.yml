@@ -1,6 +1,6 @@
 services:
   tesseract-api:
-    image: elgon2003/tesseract-ocr-api
+    image: ghcr.io/deadsec-security/tesseract-ocr-api:latest
     container_name: Tesseract-API
     restart: unless-stopped
     environment:
